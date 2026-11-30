@@ -55,7 +55,7 @@
   "devDependencies": {
     "@cucumber/cucumber": "^13.3.0",
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@wdio/allure-reporter": "^9.31.4",
     "@wdio/appium-service": "^10.2.0",
     "@wdio/cli": "^10.2.0",
@@ -64,19 +64,19 @@
     "@wdio/spec-reporter": "^9.31.2",
     "@wdio/types": "^9.31.2",
     "@wdio/visual-service": "^10.2.1",
-    "allure-commandline": "^2.46.1",
+    "allure-commandline": "^2.46.2",
     "appium": "^3.9.0",
     "appium-uiautomator2-driver": "^8.6.1",
     "dotenv": "^17.4.2",
-    "eslint": "^10.14.0",
+    "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.8",
     "globals": "^17.14.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.10",
+    "lint-staged": "^17.6.2",
+    "prettier": "^3.10.1",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.1",
+    "typescript-eslint": "^8.74.0",
     "webdriverio": "^9.31.6"
   }
 }
